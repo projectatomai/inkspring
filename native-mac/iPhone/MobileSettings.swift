@@ -71,7 +71,7 @@ struct MobileSettingsView: View {
                         supportRow("Send Feedback", icon: "bubble.left.and.bubble.right")
                     }
                     Link(destination: InkspringCommunity.apps) {
-                        supportRow("More Free Apps by Protomota", icon: "arrow.up.forward.app")
+                        supportRow("More Free Apps from Project ATOM", icon: "arrow.up.forward.app")
                     }
                 } header: {
                     Text("Support Inkspring").foregroundStyle(palette.muted)
@@ -101,9 +101,9 @@ struct MobileSettingsView: View {
                 }
                 .listRowBackground(palette.card)
 
-                Section("Product updates") {
-                    Link(destination: InkspringCommunity.newsletter) {
-                        supportRow("Protomota newsletter", icon: "envelope")
+                Section("Community") {
+                    Link(destination: InkspringCommunity.community) {
+                        supportRow("Glimmer community", icon: "person.2")
                     }
                 }
                 .listRowBackground(palette.card)
@@ -145,16 +145,16 @@ struct MobileSettingsView: View {
     }
 
     private var protomotaProductPill: some View {
-        Link(destination: URL(string: "https://protomota.com/")!) {
+        Link(destination: URL(string: "https://projectatom.ai/")!) {
             HStack(spacing: 8) {
-                Image("ProtomotaLogo")
+                Image("ProjectAtomLogo")
                     .renderingMode(.original)
                     .resizable()
                     .scaledToFit()
                     .frame(width: 22, height: 22)
                     .clipShape(.rect(cornerRadius: 6))
                     .accessibilityHidden(true)
-                Text("A Protomota Product")
+                Text("A Project ATOM app")
                     .font(.subheadline.weight(.semibold))
                 Image(systemName: "arrow.up.right")
                     .font(.caption.weight(.medium))

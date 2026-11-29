@@ -84,7 +84,7 @@ struct InkspringSupportTicketsView: View {
             Button("Delete Support Account", role: .destructive) { Task { await store.deleteAccount() } }
             Button("Keep My Account", role: .cancel) { }
         } message: {
-            Text("This permanently deletes your Protomota support profile, tickets and conversations for all apps. Unused tickets will no longer be available. Your local notes stay on your device.")
+            Text("This permanently deletes your support profile, tickets and conversations for all apps. Unused tickets will no longer be available. Your local notes stay on your device.")
         }
         .alert("Delete this conversation?", isPresented: Binding(
             get: { ticketToDelete != nil },
@@ -113,7 +113,7 @@ struct InkspringSupportTicketsView: View {
         }
     }
     private var ticketCoverage: Text {
-        Text("Support is free. Get help with Inkspring on iPhone, iPad, and Mac in a private conversation with Protomota Support.")
+        Text("Support is free. Get help with Inkspring on iPhone, iPad, and Mac in a private conversation with the support team.")
     }
 
     private var accountView: some View {
@@ -326,7 +326,7 @@ struct InkspringSupportTicketsView: View {
                     .font(.caption).foregroundStyle(.secondary)
             }.frame(maxWidth: .infinity, alignment: .leading).padding()
             if submittedTicketID == ticket.id {
-                Label("Your request was sent to Protomota. Check this ticket or your Apple account email for confirmation.",
+                Label("Your support request was sent. Check this ticket or your Apple account email for confirmation.",
                       systemImage: "checkmark.circle")
                     .font(.callout).frame(maxWidth: .infinity, alignment: .leading).padding()
                     .accessibilityIdentifier("supportRequestSent")

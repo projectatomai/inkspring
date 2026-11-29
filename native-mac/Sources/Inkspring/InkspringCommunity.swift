@@ -7,12 +7,12 @@ import AppKit
 
 enum InkspringCommunity {
     static let website = URL(string: "https://inkspring.ai/")!
-    static let apps = URL(string: "https://protomota.com/apps")!
-    static let support = URL(string: "https://protomota.com/support?app=inkspring")!
+    static let apps = URL(string: "https://projectatom.ai/apps")!
+    static let support = URL(string: "https://inkspring.ai/help")!
     static let websiteHelp = URL(string: "https://inkspring.ai/help")!
-    static let feedback = URL(string: "https://protomota.com/apps?app=inkspring#feedback")!
+    static let feedback = URL(string: "https://projectatom.ai/apps?app=inkspring#feedback")!
     static let appStoreReview = URL(string: "https://apps.apple.com/app/id6834006000?action=write-review")!
-    static let newsletter = URL(string: "https://newsletter.protomota.com/")!
+    static let community = URL(string: "https://projectatom.ai/glimmer#trade-communities")!
 }
 
 #if os(macOS)

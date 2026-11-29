@@ -51,7 +51,7 @@ fi
 cp "$project/com.protomota.inkspring.native.daily-backup.plist" "$bundle/Contents/Library/LaunchAgents/"
 cp "$project/Resources/models.json" "$bundle/Contents/Resources/models.json"
 cp "$project/../build/icon.icns" "$bundle/Contents/Resources/Inkspring.icns"
-cp "$project/iPhone/Assets.xcassets/ProtomotaLogo.imageset/protomota-logo.png" "$bundle/Contents/Resources/"
+cp "$project/iPhone/Assets.xcassets/ProjectAtomLogo.imageset/project-atom-logo.png" "$bundle/Contents/Resources/"
 cp -R "$project/Resources/PlatformIcons" "$bundle/Contents/Resources/"
 cp "$project/../build/installer-background.tiff" "$bundle/Contents/Resources/"
 cp -R "$project/Resources/Fonts" "$bundle/Contents/Resources/Fonts"

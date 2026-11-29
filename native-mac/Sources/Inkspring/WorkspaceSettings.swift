@@ -904,7 +904,7 @@ struct AboutInkspring: View {
             Link(destination: URL(string: "https://inkspring.ai/")!) {
                 StudioLinkOutLabel { Label("Inkspring website", systemImage: "globe") }
             }
-            Link(destination: URL(string: "https://github.com/protomota/inkspring")!) {
+            Link(destination: URL(string: "https://github.com/projectatomai/inkspring")!) {
                 StudioLinkOutLabel { Label("View source on GitHub", systemImage: "chevron.left.forwardslash.chevron.right") }
             }
         }
@@ -936,9 +936,9 @@ private struct InkspringBrandIcon: View {
 
 private struct ProtomotaProductPill: View {
     var body: some View {
-        Link(destination: URL(string: "https://protomota.com/")!) {
+        Link(destination: URL(string: "https://projectatom.ai/")!) {
             HStack(spacing: 8) {
-                if let url = Bundle.main.url(forResource: "protomota-logo", withExtension: "png"),
+                if let url = Bundle.main.url(forResource: "project-atom-logo", withExtension: "png"),
                    let logo = NSImage(contentsOf: url) {
                     Image(nsImage: logo)
                         .renderingMode(.original)
@@ -948,7 +948,7 @@ private struct ProtomotaProductPill: View {
                         .clipShape(.rect(cornerRadius: 6))
                         .accessibilityHidden(true)
                 }
-                Text("A Protomota Product")
+                Text("A Project ATOM app")
                     .font(InkspringTypography.interface(13).weight(.semibold))
                     .lineLimit(1)
                 Image(systemName: "arrow.up.right")
@@ -965,7 +965,7 @@ private struct ProtomotaProductPill: View {
             .contentShape(Capsule())
         }
         .buttonStyle(.plain)
-        .help("Visit protomota.com")
+        .help("Visit projectatom.ai")
     }
 }
 
@@ -1042,8 +1042,8 @@ private struct InkspringSupportCards: View {
         SupportCardLayout {
             card("Feedback", detail: "Tell us what works and what could be better.",
                  symbol: "bubble.left.and.bubble.right", action: "Send Feedback", url: InkspringCommunity.feedback, tracked: .feedback)
-            card("Protomota newsletter", detail: "Get new releases and notes from the studio.",
-                 symbol: "envelope", action: "Get product updates", url: InkspringCommunity.newsletter, tracked: .newsletter)
+            card("Glimmer community", detail: "Connect with other people using Project ATOM apps.",
+                 symbol: "person.2", action: "Explore the community", url: InkspringCommunity.community, tracked: .newsletter)
         }
     }
 
@@ -1129,7 +1129,7 @@ struct InkspringSupportSheet: View {
                         symbol: "headphones", action: .support)
                 }
                 Button { visit(.apps, url: InkspringCommunity.apps) } label: {
-                    row("More Free Apps by Protomota", detail: "Explore more free apps from our studio",
+                    row("More Free Apps from Project ATOM", detail: "Explore more free apps from Project ATOM",
                         symbol: "arrow.up.forward.app", action: .apps)
                 }
             }
