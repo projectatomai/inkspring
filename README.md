@@ -6,6 +6,8 @@
 
 <p align="center"><a href="https://inkspring.ai/download"><strong>Download for Mac</strong></a> · <a href="#build-it-yourself">Build it yourself</a> · <a href="https://inkspring.ai">Visit Inkspring</a> · <a href="LICENSE">public domain (Unlicense)</a></p>
 
+Want to help build, test, or document the app? Read the [contribution guide](CONTRIBUTING.md).
+
 ## Your social posts, crafted on Mac
 
 Collect references and post ideas, then turn an idea into an editable social draft or a newsletter. Write by hand, use a connected agent, or bring an API key. Review the text, attachments, and destination before you schedule or publish.
