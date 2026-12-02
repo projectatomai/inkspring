@@ -36,7 +36,6 @@ private struct MobileHome: View {
     @AppStorage("inkspring.mobile.theme") private var theme = StudioTheme.defaultPreference
     @State private var library = MobileLibrary()
     @State private var schedule = MobileSchedule()
-    @StateObject private var technicalSupport = InkspringSupportStore()
     @State private var tab = Self.startingTab
 
     @AppStorage("inkspring.mobile.completedWelcome", store: MobileLibrary.preferences) private var completedWelcome = MobileHome.previouslyUsed
@@ -81,7 +80,6 @@ private struct MobileHome: View {
         }
         .environment(\.studioPalette, palette)
         .labelStyle(StudioIconLabelStyle())
-        .environmentObject(technicalSupport)
         .preferredColorScheme(theme == .system ? nil : palette.colorScheme)
         .tint(palette.accent)
         .onReceive(NotificationCenter.default.publisher(for: .CKAccountChanged)) { _ in

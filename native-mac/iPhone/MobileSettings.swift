@@ -51,7 +51,6 @@ struct MobileSettingsView: View {
                 .listRowBackground(palette.card)
 
                 Section {
-                    InkspringTechnicalSupportButton()
                     Link(destination: InkspringCommunity.websiteHelp) {
                         supportRow("Setup and Troubleshooting", icon: "book")
                     }
