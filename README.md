@@ -43,7 +43,7 @@ Review and edit recent drafts, save ideas, and choose a posting day and hour. Wi
 Use a Mac with Xcode installed. The Mac app supports macOS 14 and later.
 
 ```sh
-git clone https://github.com/projectatomai/inkspring.git
+git clone https://branchwell.ai/inkspring/app.git inkspring
 cd inkspring
 native-mac/build-app.sh "$PWD/.build/local"
 open "$PWD/.build/local/Inkspring.app"
